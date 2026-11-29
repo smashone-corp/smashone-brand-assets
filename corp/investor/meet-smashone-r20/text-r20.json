@@ -1,5 +1,5 @@
 {
- "_note": "r20 29.11.2026: r19 + Bob strings r20 (creative/outbox/2026-11-29-0734-BOB-MIRA-SLIDE-STRINGS-R20-RU-EN-ES.md). Meet SmashOne r19 — тексты слайдов ru/en/es, собраны дословно 28.11.2026 по spec-ru.json Миры. RU — creative/outbox/2026-11-25-1753-BOB-KLOD-INVESTOR-CHAPTERS-RU-V4.md (глава в поле ch); слайд 38 — creative/inbox/2026-11-27-1259-KLOD-BOB-COST-LINE-FOR-SLIDE-9A-ACCEPTED.md; обложка — documentation/business-context/product-facts.yml (setup_programme). EN/ES — content-plan/investor/MEET-SMASHONE-CHAPTERS-EN.md и -ES.md (гл. 1–4, 7–9), creative/inbox/2026-11-26-ADA-BOB-MEET-EN-ES-CH5-CH6.md (гл. 5, 6). Отчёт — TEXT-R19-REPORT.md.",
+ "_note": "r20 29.11.2026 (+ AMEND 0925 six market numbers, Bob 0916): r19 + Bob strings r20 (creative/outbox/2026-11-29-0734-BOB-MIRA-SLIDE-STRINGS-R20-RU-EN-ES.md). Meet SmashOne r19 — тексты слайдов ru/en/es, собраны дословно 28.11.2026 по spec-ru.json Миры. RU — creative/outbox/2026-11-25-1753-BOB-KLOD-INVESTOR-CHAPTERS-RU-V4.md (глава в поле ch); слайд 38 — creative/inbox/2026-11-27-1259-KLOD-BOB-COST-LINE-FOR-SLIDE-9A-ACCEPTED.md; обложка — documentation/business-context/product-facts.yml (setup_programme). EN/ES — content-plan/investor/MEET-SMASHONE-CHAPTERS-EN.md и -ES.md (гл. 1–4, 7–9), creative/inbox/2026-11-26-ADA-BOB-MEET-EN-ES-CH5-CH6.md (гл. 5, 6). Отчёт — TEXT-R19-REPORT.md.",
  "chapter_line": {
   "ru": "Глава {n} из 9",
   "en": "Chapter {n} of 9",
@@ -704,21 +704,21 @@
    "ch": 6,
    "ru": {
     "title": "1. Настройка под ключ входит в $49.",
-    "market": "в одном сервисе ответа на звонки за $49 владелец настраивает всё сам, а командой — только на тарифе $299; у других под ключ — от $500.",
+    "market": "у ответчика на звонки за $49 владелец настраивает всё сам; настройку командой у таких сервисов дают на тарифах от $299 до $500 в месяц.",
     "us": "владелец говорит своими словами, команда собирает всё сама, он одобряет — внутри $49.",
     "market_label": "На рынке",
     "us_label": "У нас"
    },
    "en": {
     "title": "1. Turnkey setup is included in the $49.",
-    "market": "in one $49 call-answering service the owner sets everything up alone, and setup by a team comes only on the $299 plan; elsewhere, turnkey starts at $500.",
+    "market": "with a $49 call-answering service, the owner sets everything up alone; setup by a team comes on plans from $299 to $500 a month.",
     "us": "the owner says it in their own words, the team builds everything, and the owner approves it — inside the $49.",
     "market_label": "On the market",
     "us_label": "With us"
    },
    "es": {
     "title": "1. La configuración llave en mano está incluida en los $49.",
-    "market": "en un servicio de contestación de llamadas de $49 el dueño lo configura todo solo, y la configuración por un equipo llega solo en el plan de $299; en otros, la llave en mano empieza en $500.",
+    "market": "con un servicio de contestación de llamadas de $49, el dueño lo configura todo solo; la configuración por un equipo llega en planes de $299 a $500 al mes.",
     "us": "el dueño lo cuenta con sus palabras, el equipo lo arma todo y él lo aprueba, dentro de los $49.",
     "market_label": "En el mercado",
     "us_label": "Con nosotros"
@@ -731,21 +731,21 @@
    "ch": 6,
    "ru": {
     "title": "2. Одна честная цена без двойных счётчиков.",
-    "market": "отдельная плата за ИИ-диалоги в чате, плата за то, чтобы убрать логотип сервиса, $1,50–3 за звонок сверх пакета.",
+    "market": "плата $0,99 за каждый разговор, закрытый ИИ, доплата, чтобы убрать логотип сервиса, $1,50–3 за звонок сверх пакета.",
     "us": "$49 за сотрудника, $9 за следующий канал, сверх цены — ничего.",
     "market_label": "На рынке",
     "us_label": "У нас"
    },
    "en": {
     "title": "2. One honest price, no double meters.",
-    "market": "a separate charge for AI chat conversations, a fee to remove the service's logo, $1.50–3 per call over the package.",
+    "market": "$0.99 for every conversation resolved by AI, an extra fee to remove the service's logo, $1.50–3 per call over the package.",
     "us": "$49 per employee, $9 for each additional channel, nothing on top of the price.",
     "market_label": "On the market",
     "us_label": "With us"
    },
    "es": {
     "title": "2. Un precio honesto, sin contadores dobles.",
-    "market": "un cargo aparte por las conversaciones de IA en el chat, un cargo por quitar el logotipo del servicio, $1,50–3 por llamada por encima del paquete.",
+    "market": "$0,99 por cada conversación resuelta por la IA, un cargo extra por quitar el logotipo del servicio, $1,50–3 por llamada por encima del paquete.",
     "us": "$49 por empleado, $9 por cada canal adicional, nada por encima del precio.",
     "market_label": "En el mercado",
     "us_label": "Con nosotros"
@@ -758,21 +758,21 @@
    "ch": 6,
    "ru": {
     "title": "3. Сотрудник отвечает клиентам сам.",
-    "market": "мы разобрали 27 сервисов-«помощников»: задания им даёт владелец, а клиентам сами отвечают только два.",
+    "market": "мы разобрали три известных набора «ИИ-помощников»: задания им даёт владелец, а клиентам сами отвечают только два помощника — и только по телефону.",
     "us": "ресепшионист берёт трубку, роли переписки отвечают покупателям, SMM-менеджер и видеомейкер ведут ленту.",
     "market_label": "На рынке",
     "us_label": "У нас"
    },
    "en": {
     "title": "3. The employee answers customers on its own.",
-    "market": "we looked at 27 \"AI helper\" services: the owner gives them tasks, and only two answer customers on their own.",
+    "market": "we looked at three well-known sets of \"AI helpers\": the owner gives them tasks, and only two helpers answer customers on their own — and only by phone.",
     "us": "the receptionist picks up the phone, the messaging roles answer buyers, and the SMM manager and the video maker run the feed.",
     "market_label": "On the market",
     "us_label": "With us"
    },
    "es": {
     "title": "3. El empleado responde a los clientes por su cuenta.",
-    "market": "revisamos 27 servicios de «asistentes de IA»: el dueño les da tareas, y solo dos responden a los clientes por su cuenta.",
+    "market": "revisamos tres conjuntos conocidos de «asistentes de IA»: el dueño les da tareas, y solo dos asistentes responden a los clientes por su cuenta, y solo por teléfono.",
     "us": "Recepción contesta el teléfono, los puestos de mensajes responden a los compradores, y Redes sociales y Video llevan las publicaciones.",
     "market_label": "En el mercado",
     "us_label": "Con nosotros"
@@ -785,21 +785,21 @@
    "ch": 6,
    "ru": {
     "title": "4. Один штат вокруг одной правды.",
-    "market": "телефон, чат и соцсети — три сервиса на $150–300.",
+    "market": "телефон, чат и соцсети — три отдельные подписки, у каждой свои цены и свои данные о бизнесе.",
     "us": "все сотрудники работают из одной базы и называют одну цену; в программы владельца мы не входим.",
     "market_label": "На рынке",
     "us_label": "У нас"
    },
    "en": {
     "title": "4. One staff around one truth.",
-    "market": "phone, chat and social media are three services for $150–300.",
+    "market": "phone, chat and social media are three separate subscriptions, each with its own prices and its own copy of the business details.",
     "us": "all employees work from one base and name one price; we stay out of the owner's software.",
     "market_label": "On the market",
     "us_label": "With us"
    },
    "es": {
     "title": "4. Un solo equipo en torno a una sola verdad.",
-    "market": "teléfono, chat y redes sociales son tres servicios por $150–300.",
+    "market": "teléfono, chat y redes sociales son tres suscripciones aparte, cada una con sus precios y su propia copia de los datos del negocio.",
     "us": "todos los empleados trabajan desde una sola base y dan un solo precio; no entramos en los programas del dueño.",
     "market_label": "En el mercado",
     "us_label": "Con nosotros"
@@ -1072,12 +1072,12 @@
       "Канада — 1,08 млн малых бизнесов-работодателей"
      ],
      [
-      "5,7 млн",
-      "Великобритания — 5,7 млн частных бизнесов"
+      "5,6 млн",
+      "Великобритания — 5,6 млн частных бизнесов"
      ],
      [
-      "33,1 млн",
-      "ЕС — 33,1 млн предприятий"
+      "34,0 млн",
+      "ЕС — 34,0 млн предприятий"
      ]
     ],
     "note": "Числа не складываем: у каждой страны своё определение бизнеса."
@@ -1094,12 +1094,12 @@
       "Canada — 1.08 million small employer businesses"
      ],
      [
-      "5.7 million",
-      "the United Kingdom — 5.7 million private businesses"
+      "5.6 million",
+      "the United Kingdom — 5.6 million private businesses"
      ],
      [
-      "33.1 million",
-      "the EU — 33.1 million enterprises"
+      "34.0 million",
+      "the EU — 34.0 million enterprises"
      ]
     ],
     "note": "We don't add these numbers up: each country defines a business its own way."
@@ -1116,12 +1116,12 @@
       "Canadá, 1,08 millones de pequeñas empresas con empleados"
      ],
      [
-      "5,7 millones",
-      "el Reino Unido, 5,7 millones de empresas privadas"
+      "5,6 millones",
+      "el Reino Unido, 5,6 millones de empresas privadas"
      ],
      [
-      "33,1 millones",
-      "la UE, 33,1 millones de empresas"
+      "34,0 millones",
+      "la UE, 34,0 millones de empresas"
      ]
     ],
     "note": "No sumamos estas cifras: cada país define el negocio a su manera."
