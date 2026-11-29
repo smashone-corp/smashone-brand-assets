@@ -1,0 +1,13 @@
+Capítulo 9 de 9
+Un empleado de IA de mensajes — $49 al mes.
+Costo con la cuota completa (1.000 respuestas) ≈ $15: modelo ≈ $9,7 · infraestructura por cliente ≈ $3,85 · procesamiento de pagos ≈ $1,72
+→ margen bruto ≈ 69 % Desde el 1 de enero de 2027 (Google duplica el precio del modelo) ≈ $25 → ≈ 49 %.
+Paquete Team — $299 al mes.
+Costo con la cuota completa ≈ $60
+→ margen bruto ≈ 80 % desde el 1 de enero de 2027 ≈ $89 → ≈ 70 %.
+Paquete Team Plus — $599 al mes.
+Costo con la cuota completa ≈ $122
+→ margen bruto ≈ 80 % desde el 1 de enero de 2027 ≈ $180 → ≈ 70 %.
+Todavía no hay clientes que paguen; el gasto se calculó en negocios de demostración.
+La cuota completa es el límite superior del gasto; la carga típica de un cliente aún no se ha medido.
+Sin las horas de nuestro equipo para la configuración y el acompañamiento; los pagos a socios (10 % + 10 %) no están incluidos.

@@ -1,0 +1,20 @@
+Meet SmashOne
+Chapter 9 of 9
+One messaging AI employee — $49 a month.
+Cost at full quota (1,000 replies) ≈ $15: model ≈ $9.7 · infrastructure per client ≈ $3.85 · card processing ≈ $1.72
+→ gross margin
+≈ 69%
+From January 1, 2027 (Google doubles the model price) ≈ $25 → ≈ 49%.
+Team package — $299 a month.
+Cost at full quota ≈ $60
+→ gross margin
+≈ 80%
+from January 1, 2027 ≈ $89 → ≈ 70%.
+Team Plus package — $599 a month.
+Cost at full quota ≈ $122
+→ gross margin
+≈ 80%
+from January 1, 2027 ≈ $180 → ≈ 70%.
+No paying clients yet; the cost was calculated on demo businesses.
+Full quota is the upper bound of cost; a typical client's load is not measured yet.
+Excludes our team's hours for setup and support; partner payouts (10% + 10%) are not included.

@@ -1,0 +1,1294 @@
+{
+ "_note": "r20 29.11.2026: r19 + Bob strings r20 (creative/outbox/2026-11-29-0734-BOB-MIRA-SLIDE-STRINGS-R20-RU-EN-ES.md). Meet SmashOne r19 — тексты слайдов ru/en/es, собраны дословно 28.11.2026 по spec-ru.json Миры. RU — creative/outbox/2026-11-25-1753-BOB-KLOD-INVESTOR-CHAPTERS-RU-V4.md (глава в поле ch); слайд 38 — creative/inbox/2026-11-27-1259-KLOD-BOB-COST-LINE-FOR-SLIDE-9A-ACCEPTED.md; обложка — documentation/business-context/product-facts.yml (setup_programme). EN/ES — content-plan/investor/MEET-SMASHONE-CHAPTERS-EN.md и -ES.md (гл. 1–4, 7–9), creative/inbox/2026-11-26-ADA-BOB-MEET-EN-ES-CH5-CH6.md (гл. 5, 6). Отчёт — TEXT-R19-REPORT.md.",
+ "chapter_line": {
+  "ru": "Глава {n} из 9",
+  "en": "Chapter {n} of 9",
+  "es": "Capítulo {n} de 9"
+ },
+ "checked": {
+  "strings": 456,
+  "verbatim_ok": 442,
+  "changed": 3,
+  "missing_en": 6,
+  "missing_es": 6,
+  "_how": "strings = все текстовые строки ru/en/es кроме source, ключей и id; verbatim_ok — сплошная подстрока своего источника после нормализации пробелов (проверка скриптом 28.11); changed — строки RU, которые изменены против spec-ru.json (11-twelve g2, 32 bigs×2), их EN/ES поставлены по изменённому; missing_* — пустые строки слайда 38 (3 строки + 3 оговорки); ru обложки line/sub пусты — близнецов _ru в банке нет (2 строки, входят в 14 пустых вместе с 12 строками слайда 38)."
+ },
+ "slides": [
+  {
+   "id": "00-cover",
+   "kind": "cover",
+   "ch": 0,
+   "ru": {
+    "title": "Meet SmashOne",
+    "line_key": "setup_programme.product_line",
+    "sub_key": "setup_programme.slogan",
+    "line": "AI employees for your business.",
+    "sub": "Made to fit you. Priced for everyone."
+   },
+   "en": {
+    "title": "Meet SmashOne",
+    "line_key": "setup_programme.product_line",
+    "sub_key": "setup_programme.slogan",
+    "line": "AI employees for your business.",
+    "sub": "Made to fit you. Priced for everyone."
+   },
+   "es": {
+    "title": "Meet SmashOne",
+    "line_key": "setup_programme.product_line_es",
+    "sub_key": "setup_programme.slogan_es",
+    "line": "Empleados de IA para su negocio.",
+    "sub": "Made to fit you. Priced for everyone."
+   },
+   "notes": "В банке есть ключи product_line и slogan и близнецы _es; близнецов _ru НЕТ — ru.line и ru.sub пустые (решение Миры/Клода). Поля line и sub добавлены рядом с line_key/sub_key — значения банка дословно."
+  },
+  {
+   "id": "01-ch1",
+   "kind": "opener",
+   "ch": 1,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "02-one-truth",
+   "kind": "hub",
+   "ch": 1,
+   "ru": {
+    "title": "Одна база — одна правда:",
+    "line": "поменяли цену один раз, её называют и на звонке, и в сообщениях, и в постах.",
+    "in": [
+     "профиль",
+     "каталог",
+     "знания"
+    ],
+    "in_more": "заявки, записи, заказы, звонки, переписки",
+    "out": [
+     "на звонке",
+     "в сообщениях",
+     "в постах"
+    ]
+   },
+   "en": {
+    "title": "One base, one truth:",
+    "line": "change a price once, and it's right on the call, in messages and in posts.",
+    "in": [
+     "profile",
+     "catalog",
+     "knowledge"
+    ],
+    "in_more": "requests, bookings, orders, calls, conversations",
+    "out": [
+     "on the call",
+     "in messages",
+     "in posts"
+    ]
+   },
+   "es": {
+    "title": "Una base, una verdad:",
+    "line": "cambia un precio una vez y ya está bien en la llamada, en los mensajes y en las publicaciones.",
+    "in": [
+     "perfil",
+     "catálogo",
+     "conocimiento"
+    ],
+    "in_more": "solicitudes, citas, pedidos, llamadas, conversaciones",
+    "out": [
+     "en la llamada",
+     "en los mensajes",
+     "en las publicaciones"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "03-not-in-your-systems",
+   "kind": "statement",
+   "ch": 1,
+   "ru": {
+    "title": "В программы владельца мы не входим.",
+    "line": "Ему нечего подключать и внедрять: у нас своя копия того, что бизнес и так показывает клиентам, — цены, часы, услуги."
+   },
+   "en": {
+    "title": "We stay out of the owner's software.",
+    "line": "There is nothing for them to connect or roll out: we keep our own copy of what the business already shows customers — prices, hours, services."
+   },
+   "es": {
+    "title": "No entramos en los programas del dueño.",
+    "line": "No tiene nada que conectar ni implantar: tenemos nuestra propia copia de lo que el negocio ya muestra a los clientes: precios, horarios, servicios."
+   },
+   "notes": ""
+  },
+  {
+   "id": "04-ch2",
+   "kind": "opener",
+   "ch": 2,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "05-no-staff",
+   "kind": "number",
+   "ch": 2,
+   "ru": {
+    "big": "29,8 млн",
+    "line": "В США 36,2 млн малых бизнесов, и 29,8 млн из них работают без наёмных работников: владелец сам себе и ресепшионист, и продавец, и автор постов.",
+    "source": "SBA Office of Advocacy, FAQ 2026"
+   },
+   "en": {
+    "big": "29.8 million",
+    "line": "There are 36.2 million small businesses in the U.S., and 29.8 million of them have no employees: the owner is their own receptionist, salesperson and post writer.",
+    "source": "SBA Office of Advocacy, FAQ 2026"
+   },
+   "es": {
+    "big": "29,8 millones",
+    "line": "En EE. UU. hay 36,2 millones de pequeños negocios, y 29,8 millones de ellos no tienen empleados: el dueño es su propio recepcionista, vendedor y autor de publicaciones.",
+    "source": "SBA Office of Advocacy, FAQ 2026"
+   },
+   "notes": ""
+  },
+  {
+   "id": "06-seven-percent",
+   "kind": "number",
+   "ch": 2,
+   "ru": {
+    "big": "7 %",
+    "line": "ИИ уже пробует каждая четвёртая фирма с наёмными работниками. Из тех, кто им пользуется, полностью встроили его в работу 7 %.",
+    "source": "Census BTOS 2026 · Fed Small Business Credit Survey 2026"
+   },
+   "en": {
+    "big": "7%",
+    "line": "One in four firms with employees is already trying AI. Of those who use it, 7% have fully built it into their work.",
+    "source": "Census BTOS 2026 · Fed Small Business Credit Survey 2026"
+   },
+   "es": {
+    "big": "7 %",
+    "line": "Una de cada cuatro empresas con empleados ya prueba la IA. De quienes la usan, el 7 % la ha integrado por completo en su trabajo.",
+    "source": "Census BTOS 2026 · Fed Small Business Credit Survey 2026"
+   },
+   "notes": ""
+  },
+  {
+   "id": "07-no-expertise",
+   "kind": "number",
+   "ch": 2,
+   "ru": {
+    "big": "71 %",
+    "line": "Третий способ отвечает на главную причину не начинать: среди фирм ЕС от десяти работников, думавших об ИИ, 71 % называют её «нет нужной экспертизы».",
+    "source": "Eurostat, 2025 · данные ЕС; по США такого замера нет"
+   },
+   "en": {
+    "big": "71%",
+    "line": "The third way to start answers the main reason not to start: among EU firms with ten or more employees that considered AI, 71% name it as \"lack of relevant expertise.\"",
+    "source": "Eurostat, 2025 · EU data; there is no such U.S. survey"
+   },
+   "es": {
+    "big": "71 %",
+    "line": "La tercera forma de empezar responde a la razón principal para no empezar: entre las empresas de la UE con diez o más empleados que consideraron la IA, el 71 % dice que les falta la experiencia necesaria.",
+    "source": "Eurostat, 2025 · datos de la UE; en EE. UU. no hay una medición así"
+   },
+   "notes": "ES: у Ады цитата «нет нужной экспертизы» передана без кавычек («dice que les falta la experiencia necesaria») — взято как есть."
+  },
+  {
+   "id": "08-three-ways-in",
+   "kind": "three",
+   "ch": 2,
+   "ru": {
+    "title": "С чего начинает владелец — зависит от того, что он уже понял. Все три способа ведут в одну базу:",
+    "cols": [
+     {
+      "head": "«Я знаю, кто мне нужен»",
+      "body": "ИИ-сотрудник на одну должность за $49 в месяц"
+     },
+     {
+      "head": "«Хочу, чтобы ИИ знал о моём бизнесе»",
+      "body": "бесплатная проверка того, что ИИ-ассистенты говорят о бизнесе; по её итогу — сотрудник за $49 или команда"
+     },
+     {
+      "head": "«Понимаю, что без ИИ уже никуда», но разбираться некогда",
+      "body": "подписка на команду, которая всё сделает за владельца, — $299 или $599"
+     }
+    ]
+   },
+   "en": {
+    "title": "Where an owner starts depends on what they already understand. All three ways lead to one base:",
+    "cols": [
+     {
+      "head": "\"I know whom I need\"",
+      "body": "an AI employee for one role at $49 a month"
+     },
+     {
+      "head": "\"I want AI to know my business\"",
+      "body": "a check of what AI assistants say about the business, at no cost; after it, an employee for $49 or the team"
+     },
+     {
+      "head": "\"I see there is no getting by without AI,\" but no time to figure it out",
+      "body": "a subscription to a team that does it all for the owner — $299 or $599"
+     }
+    ]
+   },
+   "es": {
+    "title": "Por dónde empieza el dueño depende de lo que ya entiende. Las tres formas llevan a una sola base:",
+    "cols": [
+     {
+      "head": "«Sé a quién necesito»",
+      "body": "un empleado de IA para un puesto por $49 al mes"
+     },
+     {
+      "head": "«Quiero que la IA conozca mi negocio»",
+      "body": "una revisión sin costo de lo que dicen los asistentes de IA sobre el negocio; después, un empleado por $49 o el equipo"
+     },
+     {
+      "head": "«Entiendo que sin IA ya no se puede», pero no tengo tiempo para entenderla",
+      "body": "una suscripción a un equipo que lo hace todo por el dueño: $299 o $599"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "09-ch3",
+   "kind": "opener",
+   "ch": 3,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "10-forty-nine",
+   "kind": "number",
+   "ch": 3,
+   "ru": {
+    "big": "$49",
+    "line": "За $49 в месяц владелец нанимает одного ИИ-сотрудника на одну должность. Один канал входит в цену — например, сообщения Instagram; каждый следующий — $9 в месяц."
+   },
+   "en": {
+    "big": "$49",
+    "line": "The owner hires one AI employee for one role. Each AI employee is $49 a month with one channel included — for example, Instagram messages. Each additional channel is $9 a month."
+   },
+   "es": {
+    "big": "$49",
+    "line": "El dueño contrata un empleado de IA para un puesto. Cada empleado de IA cuesta $49 al mes e incluye un canal, por ejemplo los mensajes de Instagram. Cada canal adicional cuesta $9 al mes."
+   },
+   "notes": "EN/ES построены иначе (фраза банка role_plan.say_price_to_customer): три предложения против двух русских; взяты целиком, смысл тот же."
+  },
+  {
+   "id": "11-twelve",
+   "kind": "twelve",
+   "ch": 3,
+   "ru": {
+    "title": "Должностей двенадцать.",
+    "g1": "Восемь владелец нанимает сам в аккаунте SmashOne",
+    "p1": [
+     [
+      "avery",
+      "Эйвери",
+      "администратор"
+     ],
+     [
+      "jordan",
+      "Джордан",
+      "ресепшионист"
+     ],
+     [
+      "rene",
+      "Рене",
+      "координатор записи"
+     ],
+     [
+      "reese",
+      "Риз",
+      "квалификатор заявок"
+     ],
+     [
+      "blake",
+      "Блейк",
+      "продавец-консультант"
+     ],
+     [
+      "ruby",
+      "Руби",
+      "поддержка клиентов"
+     ],
+     [
+      "sloane",
+      "Слоан",
+      "SMM-менеджер"
+     ],
+     [
+      "sage",
+      "Сейдж",
+      "видеомейкер"
+     ]
+    ],
+    "g2": "Ещё четырёх подключает наша команда по просьбе владельца",
+    "p2": [
+     [
+      "miles",
+      "Майлз",
+      "бизнес-советник"
+     ],
+     [
+      "piper",
+      "Пайпер",
+      "маркетинг-ассистент"
+     ],
+     [
+      "rowan",
+      "Роуэн",
+      "наблюдатель за репутацией в ИИ"
+     ],
+     [
+      "nico",
+      "Нико",
+      "веб-мастер"
+     ]
+    ]
+   },
+   "en": {
+    "title": "There are twelve roles.",
+    "g1": "Eight the owner hires directly in their SmashOne account",
+    "p1": [
+     [
+      "avery",
+      "Avery",
+      "administrator"
+     ],
+     [
+      "jordan",
+      "Jordan",
+      "receptionist"
+     ],
+     [
+      "rene",
+      "Rene",
+      "appointment coordinator"
+     ],
+     [
+      "reese",
+      "Reese",
+      "lead qualifier"
+     ],
+     [
+      "blake",
+      "Blake",
+      "sales consultant"
+     ],
+     [
+      "ruby",
+      "Ruby",
+      "customer support"
+     ],
+     [
+      "sloane",
+      "Sloane",
+      "SMM manager"
+     ],
+     [
+      "sage",
+      "Sage",
+      "video maker"
+     ]
+    ],
+    "g2": "Four more our team connects at the owner's request",
+    "p2": [
+     [
+      "miles",
+      "Miles",
+      "business advisor"
+     ],
+     [
+      "piper",
+      "Piper",
+      "marketing assistant"
+     ],
+     [
+      "rowan",
+      "Rowan",
+      "AI reputation watcher"
+     ],
+     [
+      "nico",
+      "Nico",
+      "webmaster"
+     ]
+    ]
+   },
+   "es": {
+    "title": "Son doce puestos.",
+    "g1": "Ocho los contrata el dueño por su cuenta, en su cuenta de SmashOne",
+    "p1": [
+     [
+      "avery",
+      "Avery",
+      "Administración"
+     ],
+     [
+      "jordan",
+      "Jordan",
+      "Recepción"
+     ],
+     [
+      "rene",
+      "Rene",
+      "Citas"
+     ],
+     [
+      "reese",
+      "Reese",
+      "Clientes nuevos"
+     ],
+     [
+      "blake",
+      "Blake",
+      "Ventas"
+     ],
+     [
+      "ruby",
+      "Ruby",
+      "Atención al cliente"
+     ],
+     [
+      "sloane",
+      "Sloane",
+      "Redes sociales"
+     ],
+     [
+      "sage",
+      "Sage",
+      "Video"
+     ]
+    ],
+    "g2": "Otros cuatro los conecta nuestro equipo a petición del dueño",
+    "p2": [
+     [
+      "miles",
+      "Miles",
+      "Asesoría"
+     ],
+     [
+      "piper",
+      "Piper",
+      "Marketing"
+     ],
+     [
+      "rowan",
+      "Rowan",
+      "Reputación en la IA"
+     ],
+     [
+      "nico",
+      "Nico",
+      "Sitio web"
+     ]
+    ]
+   },
+   "notes": "g2 изменён во всех языках: в главе «Ещё четыре — Майлз (…) … и Нико (веб-мастер) — ведёт наша команда по заявке»; «Ещё четыре ведёт наша команда по заявке» — не сплошной кусок. Взят «ведёт наша команда по заявке». Должности — как в тексте гл. 3 (EN строчными; ES — именами банка; у Роуэна в главе ES «Reputación en la IA», в словаре «Reputación (IA)» — взято из главы)."
+  },
+  {
+   "id": "12-double-safety",
+   "kind": "pair",
+   "ch": 3,
+   "ru": {
+    "title": "Двойная страховка:",
+    "line": "первый наём начинается с 7 пробных дней, и на каждый наём — 14 дней на возврат.",
+    "bigs": [
+     "7",
+     "14"
+    ]
+   },
+   "en": {
+    "title": "Two safety nets:",
+    "line": "your first hire starts with 7 trial days, and every hire comes with a 14-day money-back window.",
+    "bigs": [
+     "7",
+     "14"
+    ]
+   },
+   "es": {
+    "title": "Doble red de seguridad:",
+    "line": "su primera contratación empieza con 7 días de prueba, y cada contratación tiene 14 días para pedir el reembolso.",
+    "bigs": [
+     "7",
+     "14"
+    ]
+   },
+   "notes": "EN: «14» стоит внутри «14-day»."
+  },
+  {
+   "id": "13-ch4",
+   "kind": "opener",
+   "ch": 4,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "14-eighteen-of-twenty",
+   "kind": "number",
+   "ch": 4,
+   "ru": {
+    "big": "18 из 20",
+    "line": "24.11 мы прошли 20 связок «ниша × район» во Флориде: в 18 из 20 ни Google, ни ChatGPT нашего будущего адресата не назвали. Этим владельцам и пошли первые письма."
+   },
+   "en": {
+    "big": "18 of 20",
+    "line": "On November 24 we went through 20 \"niche × area\" pairs in Florida: in 18 of 20, neither Google nor ChatGPT named our future recipient. These owners got our first letters."
+   },
+   "es": {
+    "big": "18 de 20",
+    "line": "El 24 de noviembre recorrimos 20 pares «rubro × zona» en Florida: en 18 de 20, ni Google ni ChatGPT nombraron a nuestro futuro destinatario. A esos dueños les llegaron nuestros primeros correos."
+   },
+   "notes": ""
+  },
+  {
+   "id": "15-check-letter-work",
+   "kind": "steps",
+   "ch": 4,
+   "ru": {
+    "title": "Проверка — дверь в два продукта",
+    "steps": [
+     {
+      "head": "Проверка на сайте.",
+      "body": "Владелец вводит название бизнеса и город на smashone.us/check/ — бесплатно."
+     },
+     {
+      "head": "Проверка перед письмом.",
+      "body": "С неё начинается каждое наше письмо владельцу."
+     },
+     {
+      "head": "По итогу проверки.",
+      "body": "Владелец нанимает сотрудника за $49 или берёт команду за $299 или $599."
+     }
+    ]
+   },
+   "en": {
+    "title": "The check is the door to two products",
+    "steps": [
+     {
+      "head": "The website check.",
+      "body": "The owner enters the business name and city at smashone.us/check/, at no cost."
+     },
+     {
+      "head": "The check before a letter.",
+      "body": "Every letter we send an owner starts from it."
+     },
+     {
+      "head": "After the check.",
+      "body": "The owner hires an employee for $49 or takes the team for $299 or $599."
+     }
+    ]
+   },
+   "es": {
+    "title": "La revisión es la puerta a dos productos",
+    "steps": [
+     {
+      "head": "La revisión del sitio web.",
+      "body": "El dueño escribe el nombre del negocio y la ciudad en smashone.us/check/, sin costo."
+     },
+     {
+      "head": "La revisión antes del correo.",
+      "body": "Con ella empieza cada correo que enviamos a un dueño."
+     },
+     {
+      "head": "Después de la revisión.",
+      "body": "El dueño contrata un empleado por $49 o toma el equipo por $299 o $599."
+     }
+    ]
+   },
+   "notes": "СОМНЕНИЕ: шаг 1 EN «; it is free» / ES «; es gratis» — по файлу глав Ады. В сдаче Ады 26.11 (creative/inbox/2026-11-26-ADA-BOB-MEET-EN-ES-CH5-CH6.md §5) эта часть на живом сайте снята, Клоду предложено снять «платы нет» и в русском. Нужна строка Клода."
+  },
+  {
+   "id": "16-ch5",
+   "kind": "opener",
+   "ch": 5,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "17-specialist-or-team",
+   "kind": "versus",
+   "ch": 5,
+   "ru": {
+    "left_big": "$6 560",
+    "left": "Медианная зарплата специалиста по маркетингу в США — $78 760 в год, около $6 560 в месяц, без налогов и льгот. И это один человек.",
+    "right_big": "$299",
+    "right": "За $299 или $599 в месяц владелец получает работу команды: мы проверяем бизнес, предлагаем то, что нужно именно ему, сами всё настраиваем, ведём сотрудников и остаёмся на связи.",
+    "source": "U.S. Bureau of Labor Statistics, 13-1161",
+    "right_big2": "$599",
+    "note": "Сравнение по цене, а не по одинаковой работе."
+   },
+   "en": {
+    "left_big": "$6,560",
+    "left": "The median pay of a marketing specialist in the U.S. is $78,760 a year, about $6,560 a month, before employer taxes and benefits. And that is one person.",
+    "right_big": "$299",
+    "right": "For $299 or $599 a month, the owner gets the work of a team: we check the business, suggest what this business needs, set everything up ourselves, run the employees and stay in touch.",
+    "source": "U.S. Bureau of Labor Statistics, 13-1161",
+    "right_big2": "$599",
+    "note": "A comparison of price, not of identical work."
+   },
+   "es": {
+    "left_big": "$6.560",
+    "left": "La mediana del sueldo de un especialista en marketing en EE. UU. es de $78.760 al año, unos $6.560 al mes, sin contar impuestos ni prestaciones del empleador. Y es una sola persona.",
+    "right_big": "$299",
+    "right": "Por $299 o $599 al mes, el dueño recibe el trabajo de un equipo: revisamos el negocio, proponemos lo que ese negocio necesita, lo configuramos todo nosotros, llevamos a los empleados y seguimos en contacto.",
+    "source": "U.S. Bureau of Labor Statistics, 13-1161",
+    "right_big2": "$599",
+    "note": "Una comparación de precio, no de un trabajo idéntico."
+   },
+   "notes": "EN/ES гл. 5 — из сдачи Ады 26.11 (creative/inbox/2026-11-26-ADA-BOB-MEET-EN-ES-CH5-CH6.md): в MEET-SMASHONE-CHAPTERS-EN/ES.md гл. 5 старой редакции (нет «And that is one person», другое второе предложение)."
+  },
+  {
+   "id": "18-team-and-plus",
+   "kind": "tiers",
+   "ch": 5,
+   "ru": {
+    "t1": "Team, $299",
+    "b1": "одна точка бизнеса: звонки до 300 минут, ответы до 3 000, 30 постов и 8 видео в месяц",
+    "t2": "Team Plus, $599",
+    "b2": "две точки или бизнес загруженнее: звонков, ответов и постов вдвое больше, видео 20 в месяц, плюс бизнес-советник и маркетинг-ассистент",
+    "line": "Помесячно, без платы за настройку; 14 дней на возврат."
+   },
+   "en": {
+    "t1": "Team, $299",
+    "b1": "one location: calls up to 300 minutes, up to 3,000 replies, 30 posts and 8 videos a month",
+    "t2": "Team Plus, $599",
+    "b2": "two locations or a busier business: twice the calls, replies and posts, 20 videos a month, plus an AI business advisor and an AI marketing assistant",
+    "line": "Month to month, no annual contract. There is no setup fee. If it is not for you in the first 14 days, you get your money back."
+   },
+   "es": {
+    "t1": "Team, $299",
+    "b1": "un local: llamadas de hasta 300 minutos, hasta 3.000 respuestas, 30 publicaciones y 8 videos al mes",
+    "t2": "Team Plus, $599",
+    "b2": "dos locales o un negocio con más trabajo: el doble de llamadas, respuestas y publicaciones, 20 videos al mes, más un asesor de negocio de IA y un asistente de marketing de IA",
+    "line": "Mes a mes, sin contrato anual. No hay costo de configuración. Si en los primeros 14 días no es para usted, le devolvemos su dinero."
+   },
+   "notes": "line EN/ES — фраза банка terms_say целиком: три предложения против одного русского, плюс «no annual contract / sin contrato anual», которого в RU нет. Более короткого сплошного куска у Ады нет. Источник — сдача Ады 26.11."
+  },
+  {
+   "id": "19-no-payroll",
+   "kind": "statement",
+   "ch": 5,
+   "ru": {
+    "title": "Компания сама работает на ИИ — без штата.",
+    "line": "Поэтому индивидуальная настройка стоит как массовая, а рост не упирается в найм."
+   },
+   "en": {
+    "title": "The company itself runs on AI employees, not on a payroll.",
+    "line": "That's why a custom setup costs the same as a standard one, and growth isn't limited by hiring."
+   },
+   "es": {
+    "title": "La propia empresa funciona con empleados de IA, no con una nómina.",
+    "line": "Por eso una configuración a medida cuesta lo mismo que una estándar, y el crecimiento no depende de contratar."
+   },
+   "notes": ""
+  },
+  {
+   "id": "20-ch6",
+   "kind": "opener",
+   "ch": 6,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "21-why-1",
+   "kind": "compare",
+   "ch": 6,
+   "ru": {
+    "title": "1. Настройка под ключ входит в $49.",
+    "market": "в одном сервисе ответа на звонки за $49 владелец настраивает всё сам, а командой — только на тарифе $299; у других под ключ — от $500.",
+    "us": "владелец говорит своими словами, команда собирает всё сама, он одобряет — внутри $49.",
+    "market_label": "На рынке",
+    "us_label": "У нас"
+   },
+   "en": {
+    "title": "1. Turnkey setup is included in the $49.",
+    "market": "in one $49 call-answering service the owner sets everything up alone, and setup by a team comes only on the $299 plan; elsewhere, turnkey starts at $500.",
+    "us": "the owner says it in their own words, the team builds everything, and the owner approves it — inside the $49.",
+    "market_label": "On the market",
+    "us_label": "With us"
+   },
+   "es": {
+    "title": "1. La configuración llave en mano está incluida en los $49.",
+    "market": "en un servicio de contestación de llamadas de $49 el dueño lo configura todo solo, y la configuración por un equipo llega solo en el plan de $299; en otros, la llave en mano empieza en $500.",
+    "us": "el dueño lo cuenta con sus palabras, el equipo lo arma todo y él lo aprueba, dentro de los $49.",
+    "market_label": "En el mercado",
+    "us_label": "Con nosotros"
+   },
+   "notes": "Гл. 6 EN/ES — из сдачи Ады 26.11 (блоки «On the market — With us» / «En el mercado — Con nosotros»): в MEET-SMASHONE-CHAPTERS-EN/ES.md гл. 6 старой редакции, блоков там нет."
+  },
+  {
+   "id": "22-why-2",
+   "kind": "compare",
+   "ch": 6,
+   "ru": {
+    "title": "2. Одна честная цена без двойных счётчиков.",
+    "market": "отдельная плата за ИИ-диалоги в чате, плата за то, чтобы убрать логотип сервиса, $1,50–3 за звонок сверх пакета.",
+    "us": "$49 за сотрудника, $9 за следующий канал, сверх цены — ничего.",
+    "market_label": "На рынке",
+    "us_label": "У нас"
+   },
+   "en": {
+    "title": "2. One honest price, no double meters.",
+    "market": "a separate charge for AI chat conversations, a fee to remove the service's logo, $1.50–3 per call over the package.",
+    "us": "$49 per employee, $9 for each additional channel, nothing on top of the price.",
+    "market_label": "On the market",
+    "us_label": "With us"
+   },
+   "es": {
+    "title": "2. Un precio honesto, sin contadores dobles.",
+    "market": "un cargo aparte por las conversaciones de IA en el chat, un cargo por quitar el logotipo del servicio, $1,50–3 por llamada por encima del paquete.",
+    "us": "$49 por empleado, $9 por cada canal adicional, nada por encima del precio.",
+    "market_label": "En el mercado",
+    "us_label": "Con nosotros"
+   },
+   "notes": "Гл. 6 EN/ES — из сдачи Ады 26.11 (блоки «On the market — With us» / «En el mercado — Con nosotros»): в MEET-SMASHONE-CHAPTERS-EN/ES.md гл. 6 старой редакции, блоков там нет."
+  },
+  {
+   "id": "23-why-3",
+   "kind": "compare",
+   "ch": 6,
+   "ru": {
+    "title": "3. Сотрудник отвечает клиентам сам.",
+    "market": "мы разобрали 27 сервисов-«помощников»: задания им даёт владелец, а клиентам сами отвечают только два.",
+    "us": "ресепшионист берёт трубку, роли переписки отвечают покупателям, SMM-менеджер и видеомейкер ведут ленту.",
+    "market_label": "На рынке",
+    "us_label": "У нас"
+   },
+   "en": {
+    "title": "3. The employee answers customers on its own.",
+    "market": "we looked at 27 \"AI helper\" services: the owner gives them tasks, and only two answer customers on their own.",
+    "us": "the receptionist picks up the phone, the messaging roles answer buyers, and the SMM manager and the video maker run the feed.",
+    "market_label": "On the market",
+    "us_label": "With us"
+   },
+   "es": {
+    "title": "3. El empleado responde a los clientes por su cuenta.",
+    "market": "revisamos 27 servicios de «asistentes de IA»: el dueño les da tareas, y solo dos responden a los clientes por su cuenta.",
+    "us": "Recepción contesta el teléfono, los puestos de mensajes responden a los compradores, y Redes sociales y Video llevan las publicaciones.",
+    "market_label": "En el mercado",
+    "us_label": "Con nosotros"
+   },
+   "notes": "Гл. 6 EN/ES — из сдачи Ады 26.11 (блоки «On the market — With us» / «En el mercado — Con nosotros»): в MEET-SMASHONE-CHAPTERS-EN/ES.md гл. 6 старой редакции, блоков там нет."
+  },
+  {
+   "id": "24-why-4",
+   "kind": "compare",
+   "ch": 6,
+   "ru": {
+    "title": "4. Один штат вокруг одной правды.",
+    "market": "телефон, чат и соцсети — три сервиса на $150–300.",
+    "us": "все сотрудники работают из одной базы и называют одну цену; в программы владельца мы не входим.",
+    "market_label": "На рынке",
+    "us_label": "У нас"
+   },
+   "en": {
+    "title": "4. One staff around one truth.",
+    "market": "phone, chat and social media are three services for $150–300.",
+    "us": "all employees work from one base and name one price; we stay out of the owner's software.",
+    "market_label": "On the market",
+    "us_label": "With us"
+   },
+   "es": {
+    "title": "4. Un solo equipo en torno a una sola verdad.",
+    "market": "teléfono, chat y redes sociales son tres servicios por $150–300.",
+    "us": "todos los empleados trabajan desde una sola base y dan un solo precio; no entramos en los programas del dueño.",
+    "market_label": "En el mercado",
+    "us_label": "Con nosotros"
+   },
+   "notes": "Гл. 6 EN/ES — из сдачи Ады 26.11 (блоки «On the market — With us» / «En el mercado — Con nosotros»): в MEET-SMASHONE-CHAPTERS-EN/ES.md гл. 6 старой редакции, блоков там нет."
+  },
+  {
+   "id": "25-why-5",
+   "kind": "compare",
+   "ch": 6,
+   "ru": {
+    "title": "5. Не нужно учить новую программу, и можно проверить до покупки.",
+    "market": "каждый сервис — ещё одна программа.",
+    "us": "владелец управляет своими ИИ-сотрудниками и всем сервисом из своего ChatGPT, на своём языке; Claude и Gemini — следующие.",
+    "us2": "Два бизнеса-образца на нашем движке — посмотрите их ленты: smashone.us/examples/",
+    "market_label": "На рынке",
+    "us_label": "У нас"
+   },
+   "en": {
+    "title": "5. No new software to learn, and you can check before you buy.",
+    "market": "every service is one more program.",
+    "us": "the owner runs their AI employees and the whole service from their own ChatGPT, in their own language; Claude and Gemini are next.",
+    "us2": "Two sample businesses on our engine — see their feeds: smashone.us/examples/",
+    "market_label": "On the market",
+    "us_label": "With us"
+   },
+   "es": {
+    "title": "5. No hay que aprender un programa nuevo, y puede comprobarlo antes de comprar.",
+    "market": "cada servicio es un programa más.",
+    "us": "el dueño maneja sus empleados de IA y todo el servicio desde su propio ChatGPT, en su idioma; Claude y Gemini vienen después.",
+    "us2": "Dos negocios de muestra con nuestro motor: vea sus publicaciones en smashone.us/examples/",
+    "market_label": "En el mercado",
+    "us_label": "Con nosotros"
+   },
+   "notes": "Гл. 6 EN/ES — из сдачи Ады 26.11 (блоки «On the market — With us» / «En el mercado — Con nosotros»): в MEET-SMASHONE-CHAPTERS-EN/ES.md гл. 6 старой редакции, блоков там нет."
+  },
+  {
+   "id": "26-ch7",
+   "kind": "opener",
+   "ch": 7,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "27-eighteen-days",
+   "kind": "number",
+   "ch": 7,
+   "ru": {
+    "big": "18 дней",
+    "line": "Сервис проверяется каждый день; вход через ChatGPT проверяем каждый час: 18 дней подряд без сбоя."
+   },
+   "en": {
+    "big": "18 days",
+    "line": "The service is checked every day; we check the way in through ChatGPT every hour: 18 days in a row without a miss."
+   },
+   "es": {
+    "big": "18 días",
+    "line": "El servicio se revisa cada día; la entrada por ChatGPT la revisamos cada hora: 18 días seguidos sin un fallo."
+   },
+   "notes": "Факт на 25.11 18:02 — строка Клоду (см. отчёт)."
+  },
+  {
+   "id": "28-call-and-write",
+   "kind": "contact",
+   "ch": 7,
+   "ru": {
+    "title": "Два живых бизнеса-образца: позвоните и напишите им до покупки.",
+    "big": "+1 656-268-0509",
+    "line": "Демо-линия Casa Lista — +1 656-268-0509; ей и ресторану Tampa Pasta House можно написать в Messenger, Instagram или Telegram.",
+    "note": "Это наши витрины на том же движке, бизнесы вымышленные."
+   },
+   "en": {
+    "title": "Two live sample businesses: call them and message them before you buy.",
+    "big": "+1 656-268-0509",
+    "line": "The Casa Lista demo line is +1 656-268-0509; you can message it and the restaurant Tampa Pasta House on Messenger, Instagram or Telegram.",
+    "note": "These are our showcases on the same engine; the businesses are fictional."
+   },
+   "es": {
+    "title": "Dos negocios de muestra en vivo: llámelos y escríbales antes de comprar.",
+    "big": "+1 656-268-0509",
+    "line": "La línea de demostración de Casa Lista es el +1 656-268-0509; a ella y al restaurante Tampa Pasta House puede escribirles por Messenger, Instagram o Telegram.",
+    "note": "Son nuestras vitrinas con el mismo motor; los negocios son ficticios."
+   },
+   "notes": "",
+   "held": "снят 28.11 12:2x МСК: в сборке презентации cdcff4d номер демо-линии и призыв «позвонить» убраны словом Клода; вернётся слайдом без номера, когда Боб даст нынешнюю фразу гл. 7 на трёх языках"
+  },
+  {
+   "id": "29-honest",
+   "kind": "statement",
+   "ch": 7,
+   "ru": {
+    "title": "Платящих клиентов пока нет; первые письма владельцам ушли 25.11.",
+    "line": "Первые четыре дня — 73 письма владельцам во Флориде, один живой ответ, ноль отписок. Доделываем: ответы на вопросы о возврате и о том, чего нет в каталоге; наём из своего ChatGPT; автоответ владельцу, который ответил на письмо, — пока отвечает человек из команды, до 15 минут."
+   },
+   "en": {
+    "title": "There are no paying customers yet; the first letters to owners went out on November 25.",
+    "line": "The first four days: 73 letters to owners in Florida, one live reply, zero unsubscribes. We are finishing: answers to questions about refunds and about things not in the catalog; hiring from your own ChatGPT; an automatic reply to an owner who answers our letter — for now a person on our team replies, within 15 minutes."
+   },
+   "es": {
+    "title": "Todavía no hay clientes que paguen; los primeros correos a dueños salieron el 25 de noviembre.",
+    "line": "Los primeros cuatro días: 73 correos a dueños en Florida, una respuesta real, cero bajas. Estamos terminando: las respuestas a preguntas sobre reembolsos y sobre lo que no está en el catálogo; la contratación desde su propio ChatGPT; la respuesta automática al dueño que contesta nuestro correo: por ahora responde una persona de nuestro equipo, en no más de 15 minutos."
+   },
+   "notes": "Список «что доделываем» — на 25.11; строка Клоду (см. отчёт)."
+  },
+  {
+   "id": "30-bring-an-owner",
+   "kind": "steps",
+   "ch": 7,
+   "ru": {
+    "title": "Приведите знакомого владельца — пусть напишет нам",
+    "steps": [
+     {
+      "head": "Знакомство",
+      "body": "показываем, что ИИ говорит о его бизнесе"
+     },
+     {
+      "head": "Предложение",
+      "body": "сотрудник за $49 или команда за $299"
+     },
+     {
+      "head": "Настройка",
+      "body": "делаем сами, он одобряет"
+     }
+    ],
+    "line": "И пусть сам скажет, выгодно ли это."
+   },
+   "en": {
+    "title": "Bring an owner you know — have them write to us",
+    "steps": [
+     {
+      "head": "Getting to know them",
+      "body": "we show what AI says about their business"
+     },
+     {
+      "head": "The offer",
+      "body": "an employee for $49 or the team for $299"
+     },
+     {
+      "head": "The setup",
+      "body": "we do it ourselves, they approve it"
+     }
+    ],
+    "line": "And let them say for themselves whether it pays off."
+   },
+   "es": {
+    "title": "Traiga a un dueño que conozca, que nos escriba",
+    "steps": [
+     {
+      "head": "Primero lo conocemos",
+      "body": "le mostramos qué dice la IA sobre su negocio"
+     },
+     {
+      "head": "La propuesta",
+      "body": "un empleado por $49 o el equipo por $299"
+     },
+     {
+      "head": "La configuración",
+      "body": "la hacemos nosotros, él la aprueba"
+     }
+    ],
+    "line": "Y que diga él mismo si le conviene."
+   },
+   "notes": "ES у Ады построено цепочкой «Primero lo conocemos: …; luego, la propuesta: …; después, la configuración, que él aprueba» — головы шагов 2–3 взяты без «luego,»/«después,», тело шага 3 — «que él aprueba». Регистр — как в источнике."
+  },
+  {
+   "id": "31-ch8",
+   "kind": "opener",
+   "ch": 8,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "32-twelve-to-forty-two",
+   "kind": "pair",
+   "ch": 8,
+   "ru": {
+    "title": "Каталог: двенадцать должностей сегодня, сорок две в плане.",
+    "line": "Ещё тридцать — в шести группах: деньги и бумаги, операции и логистика, клиенты и продажи, люди и кадры, контент и присутствие, сложные и лицензируемые.",
+    "bigs": [
+     "12",
+     "42"
+    ]
+   },
+   "en": {
+    "title": "The catalog: twelve roles today, forty-two in the plan.",
+    "line": "Thirty more sit in six groups: money and paperwork, operations and logistics, customers and sales, people and HR, content and presence, complex and licensed.",
+    "bigs": [
+     "12",
+     "42"
+    ]
+   },
+   "es": {
+    "title": "El catálogo: doce puestos hoy, cuarenta y dos en el plan.",
+    "line": "Otros treinta, en seis grupos: dinero y papeles, operaciones y logística, clientes y ventas, personas y personal, contenido y presencia, complejos y con licencia.",
+    "bigs": [
+     "12",
+     "42"
+    ]
+   },
+   "notes": "bigs изменены во всех языках: цифр «12» и «42» в тексте главы нет (только словами в заголовке; цифры есть лишь в таблице источников). Взяты слова заголовка. Цифры на слайде — только словом Клода."
+  },
+  {
+   "id": "33-both-ways",
+   "kind": "hub2",
+   "ch": 8,
+   "ru": {
+    "title": "Связь с программами бизнеса.",
+    "line": "свяжем ядро с его календарём, кассой, CRM и учётом в обе стороны: данные приходят к нам сами, а работа ИИ-сотрудников возвращается туда, где он привык её видеть.",
+    "nodes_from_line": "календарём, кассой, CRM и учётом",
+    "note": "Начать с нами можно, ничего не подключая."
+   },
+   "en": {
+    "title": "A link to the business's software.",
+    "line": "we will link the core with their calendar, point of sale, CRM and accounting both ways: data comes to us on its own, and the AI employees' work goes back where the owner is used to seeing it.",
+    "nodes_from_line": "calendar, point of sale, CRM and accounting",
+    "note": "You can start with us without connecting anything."
+   },
+   "es": {
+    "title": "Conexión con los programas del negocio.",
+    "line": "conectaremos el núcleo con su calendario, su punto de venta, su CRM y su contabilidad en ambos sentidos: los datos nos llegan solos, y el trabajo de los empleados de IA vuelve adonde el dueño está acostumbrado a verlo.",
+    "nodes_from_line": "su calendario, su punto de venta, su CRM y su contabilidad",
+    "note": "Se puede empezar con nosotros sin conectar nada."
+   },
+   "notes": "Узлы: RU делится по «, » и « и »; EN — по «, » и « and »; ES — по «, » и « y », перед каждым узлом ES стоит «su» (так у Ады)."
+  },
+  {
+   "id": "34-ten-and-ten",
+   "kind": "number",
+   "ch": 8,
+   "ru": {
+    "big": "10 % и ещё 10 %",
+    "line": "Клиенты приводят клиентов: партнёр получает 10 % от того, что платит приведённый им бизнес, и ещё 10 % — со второй линии, пока они платят. Агентства — наши клиенты и партнёры: агентство ведёт несколько своих бизнесов из одного аккаунта."
+   },
+   "en": {
+    "big": "10% and another 10%",
+    "line": "Customers bring customers: a partner earns 10% of what each business they bring pays us, and another 10% from the second line, for as long as they keep paying. Agencies are our customers and partners: an agency runs several of its businesses from one account."
+   },
+   "es": {
+    "big": "10 % y otro 10 %",
+    "line": "Los clientes traen clientes: el socio recibe el 10 % de lo que paga cada negocio que trae y otro 10 % de la segunda línea, mientras sigan pagando. Las agencias son nuestros clientes y socios: una agencia lleva varios de sus negocios desde una sola cuenta."
+   },
+   "notes": ""
+  },
+  {
+   "id": "35-ch9",
+   "kind": "opener",
+   "ch": 9,
+   "ru": {},
+   "en": {},
+   "es": {},
+   "notes": "opener — принятые r18, не меняются"
+  },
+  {
+   "id": "36-market-modules",
+   "kind": "markets",
+   "ch": 9,
+   "ru": {
+    "title": "Страна за страной.",
+    "items": [
+     [
+      "36,2 млн",
+      "Начали с США: 36,2 млн малых бизнесов."
+     ],
+     [
+      "1,08 млн",
+      "Канада — 1,08 млн малых бизнесов-работодателей"
+     ],
+     [
+      "5,7 млн",
+      "Великобритания — 5,7 млн частных бизнесов"
+     ],
+     [
+      "33,1 млн",
+      "ЕС — 33,1 млн предприятий"
+     ]
+    ],
+    "note": "Числа не складываем: у каждой страны своё определение бизнеса."
+   },
+   "en": {
+    "title": "Country by country.",
+    "items": [
+     [
+      "36.2 million",
+      "We started with the U.S.: 36.2 million small businesses."
+     ],
+     [
+      "1.08 million",
+      "Canada — 1.08 million small employer businesses"
+     ],
+     [
+      "5.7 million",
+      "the United Kingdom — 5.7 million private businesses"
+     ],
+     [
+      "33.1 million",
+      "the EU — 33.1 million enterprises"
+     ]
+    ],
+    "note": "We don't add these numbers up: each country defines a business its own way."
+   },
+   "es": {
+    "title": "País por país.",
+    "items": [
+     [
+      "36,2 millones",
+      "Empezamos por EE. UU.: 36,2 millones de pequeños negocios."
+     ],
+     [
+      "1,08 millones",
+      "Canadá, 1,08 millones de pequeñas empresas con empleados"
+     ],
+     [
+      "5,7 millones",
+      "el Reino Unido, 5,7 millones de empresas privadas"
+     ],
+     [
+      "33,1 millones",
+      "la UE, 33,1 millones de empresas"
+     ]
+    ],
+    "note": "No sumamos estas cifras: cada país define el negocio a su manera."
+   },
+   "notes": "Пункты 3–4 в EN/ES начинаются со строчной («the United Kingdom», «the EU», «el Reino Unido», «la UE») — середина предложения Ады. В ES вместо тире — запятая (так у Ады). Источников чисел на слайде нет (в спеке нет поля source) — см. отчёт."
+  },
+  {
+   "id": "37-no-payroll-in-the-base",
+   "kind": "statement",
+   "ch": 9,
+   "ru": {
+    "title": "Фонда зарплаты в основании нет.",
+    "line": "Работу в компании ведут ИИ-агенты, а не нанятые люди. Поэтому деньги идут на выход на рынки и на вычислительную мощность."
+   },
+   "en": {
+    "title": "There is no payroll in the foundation.",
+    "line": "The work in the company is done by AI agents, not by hired people. That is why the money goes to entering markets and to computing capacity."
+   },
+   "es": {
+    "title": "En la base no hay nómina.",
+    "line": "El trabajo en la empresa lo hacen agentes de IA, no personas contratadas. Por eso el dinero va a la entrada en mercados y a la capacidad de cómputo."
+   },
+   "notes": ""
+  },
+  {
+   "id": "38-cost-and-margin-9a",
+   "kind": "cost9a",
+   "ch": 9,
+   "ru": {
+    "rows": [
+     "Один ИИ-сотрудник переписки — $49 в месяц. Себестоимость при полной квоте (1000 ответов) ≈ $15: модель ≈ $9,7 · инфраструктура на клиента ≈ $3,85 · эквайринг ≈ $1,72 → валовая маржа ≈ 69 %. С 01.01.2027 (Google поднимает цену модели вдвое) ≈ $25 → ≈ 49 %.",
+     "Пакет Team — $299 в месяц. Себестоимость при полной квоте ≈ $60 → валовая маржа ≈ 80 %; с 01.01.2027 ≈ $89 → ≈ 70 %.",
+     "Пакет Team Plus — $599 в месяц. Себестоимость при полной квоте ≈ $122 → валовая маржа ≈ 80 %; с 01.01.2027 ≈ $180 → ≈ 70 %."
+    ],
+    "notes": [
+     "Платящих клиентов пока нет; расход посчитан на демо-бизнесах.",
+     "Полная квота — верхняя граница расхода; типичная загрузка клиента ещё не измерена.",
+     "Без часов нашей команды на настройку и сопровождение; партнёрские выплаты (10 % + 10 %) не включены."
+    ]
+   },
+   "en": {
+    "rows": [
+     "One messaging AI employee — $49 a month. Cost at full quota (1,000 replies) ≈ $15: model ≈ $9.7 · infrastructure per client ≈ $3.85 · card processing ≈ $1.72 → gross margin ≈ 69%. From January 1, 2027 (Google doubles the model price) ≈ $25 → ≈ 49%.",
+     "Team package — $299 a month. Cost at full quota ≈ $60 → gross margin ≈ 80%; from January 1, 2027 ≈ $89 → ≈ 70%.",
+     "Team Plus package — $599 a month. Cost at full quota ≈ $122 → gross margin ≈ 80%; from January 1, 2027 ≈ $180 → ≈ 70%."
+    ],
+    "notes": [
+     "No paying clients yet; the cost was calculated on demo businesses.",
+     "Full quota is the upper bound of cost; a typical client's load is not measured yet.",
+     "Excludes our team's hours for setup and support; partner payouts (10% + 10%) are not included."
+    ]
+   },
+   "es": {
+    "rows": [
+     "Un empleado de IA de mensajes — $49 al mes. Costo con la cuota completa (1.000 respuestas) ≈ $15: modelo ≈ $9,7 · infraestructura por cliente ≈ $3,85 · procesamiento de pagos ≈ $1,72 → margen bruto ≈ 69 %. Desde el 1 de enero de 2027 (Google duplica el precio del modelo) ≈ $25 → ≈ 49 %.",
+     "Paquete Team — $299 al mes. Costo con la cuota completa ≈ $60 → margen bruto ≈ 80 %; desde el 1 de enero de 2027 ≈ $89 → ≈ 70 %.",
+     "Paquete Team Plus — $599 al mes. Costo con la cuota completa ≈ $122 → margen bruto ≈ 80 %; desde el 1 de enero de 2027 ≈ $180 → ≈ 70 %."
+    ],
+    "notes": [
+     "Todavía no hay clientes que paguen; el gasto se calculó en negocios de demostración.",
+     "La cuota completa es el límite superior del gasto; la carga típica de un cliente aún no se ha medido.",
+     "Sin las horas de nuestro equipo para la configuración y el acompañamiento; los pagos a socios (10 % + 10 %) no están incluidos."
+    ]
+   },
+   "notes": "EN/ES ПУСТЫЕ: перевода Ады или принятого Клодом перевода в репозитории нет. Есть перевод Боба (не Ады) в его сборке meet-smashone 5701c95 — только на сервере курса, исходника в Hub нет (creative/outbox/2026-11-28-1130-BOB-KLOD-SLIDE-9A-RELEASED-KEY-3-ISSUED-SELF-CHECK.md шаг 1); приёмка Клода — 29.11 12:00. Мира просит Аду. | Клод 12:22 28.11: точка в конце первой оговорки; на слайде после крупных процентов знаков нет (в строке-источнике они остаются)."
+  },
+  {
+   "id": "39-count-together",
+   "kind": "statement",
+   "ch": 9,
+   "ru": {
+    "title": "Сумму мы предлагаем посчитать вместе:",
+    "line": "она зависит от того, на какие рынки идём и в каком порядке."
+   },
+   "en": {
+    "title": "We suggest we work out the amount together:",
+    "line": "it depends on which markets we enter and in what order."
+   },
+   "es": {
+    "title": "Le proponemos calcular la cifra juntos:",
+    "line": "depende de a qué mercados vamos y en qué orden."
+   },
+   "notes": ""
+  }
+ ],
+ "_mira_decisions": [
+  "15 шаг 1: взят сплошной фрагмент без «платы нет» / «it is free» / «es gratis» (сомнение Ады 26.11; слово о цене проверки — не на слайд)",
+  "11 g2: «Ещё четыре — ведёт наша команда по заявке» — два дословных куска одного предложения, имена между ними стоят на слайде портретами",
+  "32: крупно цифрами 12 и 42 — те же числа, что в заголовке словами (на слово Клода)",
+  "обложка RU: строки банка на английском, как на принятой обложке (близнецов _ru в банке нет)",
+  "28 снят из комплекта, из 25 убрано второе предложение («…позвоните и напишите им до покупки») — сборка презентации cdcff4d без телефона и без призыва звонить (Клод 11:39, Боб 11:35)",
+  "тексты RU сверены с ред. 4.1 (Клод 12:22): 143 строки, расхождений нет; слайд 28 не возвращается; на слайде 38 после процентов знаков нет, первая оговорка с точкой",
+  "обложка: слоган английский на всех языках (Клод 12:17); строка продукта ES — ключ банка product_line_es",
+  "Клод 12:45: слайд 25 — фраза «У нас» доведена до точки по гл. 6 ред. 4.1 и возвращено второе предложение без «позвоните» (EN/ES — текст Ады с заменой Боба «message them» / «escríbales»); слайд 37 — строка с прописной буквы",
+  "слайд 38 EN/ES — дословно из курса (сборка 3ab0987), файл Боба creative/outbox/2026-11-28-1301-…-9A-COST-AND-MARGIN-TEXT-EN-ES-RU-VERBATIM.md; оговорки абзаца разложены на три строки по точкам",
+  "28.11 14:4x МСК — телефонный ряд: ни одной строки мельче 40 px в кадре 1080 (14 px на телефоне 390, норма Клода 12:27); прибор check/phone_row_check.py. Слайд 38 в телефонном формате — исключение по оформлению: без пилюли глав и без строки «Meet SmashOne» (иначе текст 9(а) при 40 px не помещается), проценты в строке 52 px; слова и знаки те же."
+ ],
+ "openers": {
+  "2": {
+   "ru": [
+    "Кому это нужно:/три способа начать",
+    "Владелец начинает с того, что ему важно: знает, кто нужен; хочет, чтобы ИИ знал о его бизнесе; понимает, что без ИИ уже никуда."
+   ],
+   "en": [
+    "Who needs it:/three ways to start",
+    "The owner starts from what matters to them: they know whom they need; they want AI to know their business; they see there is no getting by without AI."
+   ],
+   "es": [
+    "A quién le sirve:/tres formas de empezar",
+    "El dueño empieza por lo que le importa: sabe a quién necesita; quiere que la IA conozca su negocio; ve que sin IA ya no se puede."
+   ]
+  },
+  "3": {
+   "ru": [
+    "Способ первый:/нанять одного ИИ-сотрудника — $49 в месяц",
+    null
+   ],
+   "en": [
+    "First way to start:/hire one AI employee for $49 a month",
+    null
+   ],
+   "es": [
+    "Primera forma de empezar:/contratar un empleado de IA por $49 al mes",
+    null
+   ]
+  },
+  "4": {
+   "ru": [
+    "Способ второй:/узнать, что ИИ говорит о вашем бизнесе, — и исправить это",
+    "Проверка бесплатная; по её итогу владелец нанимает сотрудника за $49 или берёт команду."
+   ],
+   "en": [
+    "Second way to start:/find out what AI says about your business — and fix it",
+    "The check costs nothing; after it, the owner hires an employee for $49 or takes the team."
+   ],
+   "es": [
+    "Segunda forma de empezar:/saber qué dice la IA sobre su negocio, y corregirlo",
+    "La revisión no cuesta nada; después, el dueño contrata un empleado por $49 o toma el equipo."
+   ]
+  },
+  "5": {
+   "ru": [
+    "Способ третий:/подписка на команду, которая всё сделает за владельца, — $299 или $599",
+    null
+   ],
+   "en": [
+    "Third way to start:/a subscription to a team that does it all for the owner — $299 or $599",
+    null
+   ],
+   "es": [
+    "Tercera forma de empezar:/una suscripción a un equipo que lo hace todo por el dueño, $299 o $599",
+    null
+   ]
+  },
+  "9": {
+   "ru": [
+    null,
+    "Начали с США; каждая следующая страна — отдельный запуск со своим списком работ и своим бюджетом."
+   ],
+   "en": [
+    null,
+    "We started with the U.S.; each next country is a separate launch with its own list of work and its own budget."
+   ],
+   "es": [
+    null,
+    "Empezamos por EE. UU.; cada país siguiente es un lanzamiento aparte, con su propia lista de trabajo y su propio presupuesto."
+   ]
+  }
+ }
+}
